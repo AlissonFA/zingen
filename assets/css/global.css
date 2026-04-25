@@ -1,0 +1,99 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  font: inherit; /* Remove as fontes de cada tag (h1, h2, p, etc...). */
+
+  -webkit-font-smoothing: antialiased; /* Fonte mais suave (funciona no safari, chrome, etc...). */
+  -moz-osx-font-smoothing: grayscale; /* Ajusta no Mozilla Firefox. */
+}
+
+/* Criação de variáveis */
+:root {
+  /* Base */
+  --bg-color: #09090B;
+  --surface-color: #18181B;
+  --stroke-color: #27272A;
+  --text-color-primary: #F4F4F5;
+  --text-color-secondary: #A1A1AA;
+
+  /* Produto */
+  --brand-gradient: #FC4A1A;
+  --brand-color-primary: #F7B733;
+  --brand-color-secondary: #FC4A1A;
+
+  /* Fontes */
+  --font-family: "Inter", system-ui, sans-serif;
+  --font-weight-base: 400;
+  --font-weight-medium: 500;
+  --font-weight-extrabold: 800;
+
+  /* REM utiliza o tamanho da fonte base (16px) como referência, então para descobrir quanto seria 40px em rem basta dividir 40 por 16. */
+  /* Mobile */
+  --font-size-h1: 2.5rem;
+  --font-size-h2: 1.5rem;
+  --font-size-h3: 1.25rem;
+  --font-size-span: 0.875rem;
+  --font-size-paragraph: 1rem;
+}
+
+/* Aplicando estilos ao elemento html */
+html {
+  font-family: var(--font-family);
+  font-weight: var(--font-weight-base);
+  font-size: var(--font-size-paragraph);
+  line-height: 1.6; /* 160% = 1.6 */
+  color: var(--text-color-primary);
+}
+
+body {
+  background-color: var(--bg-color);
+}
+
+h1, h2, h3 {
+  line-height: 1.2;
+  color: var(--text-color-primary);
+  font-weight: var(--font-weight-extrabold);
+  letter-spacing: -0.04em;
+}
+
+h1 {
+  font-size: var(--font-size-h1);
+}
+
+h2 {
+  font-size: var(--font-size-h2);
+}
+
+h3 {
+  font-size: var(--font-size-h3);
+}
+
+a {
+  text-decoration: none;
+  color: inherit; /* herdando do pai (html). */
+}
+
+/* Em alguns navegadores ao tirar o list style ele perde o sentido de ser uma lista, então ao aplicar o atributo role=list o leitor de tela vai entender. */
+/* Sempre que quiser sem a bolinha basta aplicar o atributo role=list */
+ul[role=list] {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Desktop */
+/* EM sempre busca a font-size pai (ROOT) */
+@media (width >= 80em) {
+  :root {
+    --font-size-h1: 4rem;
+    --font-size-h2: 3rem;
+    --font-size-h3: 2rem;
+  }
+}
