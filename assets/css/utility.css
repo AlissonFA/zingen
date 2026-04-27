@@ -34,8 +34,17 @@
   display: flex;
 }
 
+.items-center {
+  align-items: center;
+}
+
 .gap-1 {
   gap: 1rem;
+}
+
+/* A barra conta como texto, sem ela não daria pra por .5 */
+.gap-1\.5 {
+  gap: 1.5rem;
 }
 
 .grid {
