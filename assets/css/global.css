@@ -84,6 +84,14 @@ h3 {
 a {
   text-decoration: none;
   color: inherit; /* herdando do pai (html). */
+
+  &:hover {
+    background: linear-gradient(90deg, var(--brand-color-secondary) 0%, var(--brand-color-primary) 100%);
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
 }
 
 /* Em alguns navegadores ao tirar o list style ele perde o sentido de ser uma lista, então ao aplicar o atributo role=list o leitor de tela vai entender. */
