@@ -102,6 +102,11 @@ ul[role=list] {
   margin: 0;
 }
 
+img {
+  max-width: 100%;
+  display: inline-block;
+}
+
 /* Desktop */
 /* EM sempre busca a font-size pai (ROOT) */
 @media (width >= 80em) {
