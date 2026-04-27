@@ -37,3 +37,26 @@
   padding: 1rem 2rem; /* Cima e Baixo | Laterais */
   font-size: 1.125rem;
 }
+
+/* btn secondary */
+.btn[aria-label] {
+  position: relative;
+
+  &::before {
+    content: "";
+    position: absolute;
+    border-radius: inherit;
+    inset: 0.09375rem;
+    background-color: var(--bg-color);
+  }
+
+  &::after {
+    content: attr(aria-label); /* pega o atributo aria-label */
+    background: var(--btn-bg-color);
+    -webkit-background-clip: text;
+    background-clip: text; /* Recorte conforme o texto */
+    color: transparent;
+    position: relative;
+    z-index: 1;
+  }
+}
