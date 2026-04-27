@@ -36,12 +36,15 @@
 
   /* REM utiliza o tamanho da fonte base (16px) como referência, então para descobrir quanto seria 40px em rem basta dividir 40 por 16. */
   /* Mobile */
-  --font-size-h1: 2.5rem;
-  --font-size-h2: 1.5rem;
-  --font-size-h3: 1.25rem;
   --font-size-span: 0.875rem;
   --font-size-paragraph: 1rem;
+  --font-size-h3: 1.25rem;
+  --font-size-h2: 1.5rem;
+  --font-size-h1: 2.5rem;
 
+  --padding-block-base: 1rem;
+  --padding-block-large: 1.5rem;
+  --padding-block-extralarge: 3rem;
   --padding-inline: 1.5rem;
 
 }
@@ -99,6 +102,9 @@ ul[role=list] {
     --font-size-h2: 3rem;
     --font-size-h3: 2rem;
 
+    --padding-block-base: 1.5rem;
+    --padding-block-large: 2.5rem;
+    --padding-block-extralarge: 5rem;
     --padding-inline: 2rem;
   }
 }
