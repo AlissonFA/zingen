@@ -41,6 +41,9 @@
   --font-size-h3: 1.25rem;
   --font-size-span: 0.875rem;
   --font-size-paragraph: 1rem;
+
+  --padding-inline: 1.5rem;
+
 }
 
 /* Aplicando estilos ao elemento html */
@@ -95,5 +98,7 @@ ul[role=list] {
     --font-size-h1: 4rem;
     --font-size-h2: 3rem;
     --font-size-h3: 2rem;
+
+    --padding-inline: 2rem;
   }
 }
