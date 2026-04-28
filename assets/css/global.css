@@ -56,6 +56,8 @@ html {
   font-size: var(--font-size-paragraph);
   line-height: 1.6; /* 160% = 1.6 */
   color: var(--text-color-primary);
+
+  overflow-x: hidden; /* Impede rolagem horizontal */
 }
 
 body {
