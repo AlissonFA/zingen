@@ -58,6 +58,8 @@ html {
   color: var(--text-color-primary);
 
   overflow-x: hidden; /* Impede rolagem horizontal */
+
+  scroll-behavior: smooth;
 }
 
 body {
