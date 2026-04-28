@@ -64,6 +64,7 @@ html {
 
 body {
   background-color: var(--bg-color);
+  overflow-x: hidden; /* Impede rolagem horizontal */
 }
 
 h1, h2, h3 {
